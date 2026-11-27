@@ -1,0 +1,201 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.nav-link {
+    margin: 5px;
+    color: black;
+    font-weight: 800;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #f25454 !important;
+}
+
+.social-icon {
+    margin: 10px;
+}
+
+.social-icon a {
+    color: black;
+    margin: 0 5px;
+}
+
+.social-icon a:hover {
+    color: #f25454;
+}
+
+.hero {
+    background-image: url(slideshow-2.jpg);
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-weight: 700;
+    color: white;
+    line-height: 1.3;
+}
+
+.progress {
+    height: 5px;
+    margin-top: 6px;
+}
+
+.progress-bar {
+    background-color: #f25454;
+}
+
+.skills h3 {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.section-text h2 {
+    margin-top: 20px;
+}
+
+.section-text p {
+    color: #999;
+    font-weight: 700;
+}
+
+.text p {
+    color: rgb(136, 134, 134);
+}
+
+.section-text {
+    max-width: 650px;
+}
+
+.about {
+    padding: 100px 0;
+}
+
+.our-team {
+    margin-top: 50px;
+}
+
+.our-team h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.our-team p {
+    margin-bottom: 30px;
+}
+
+.team-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.team-icon {
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    display: flex;
+    opacity: 0;
+    background-color: rgba(242, 84, 84, 0.6);
+    transition: opacity 0.5s;
+    inset: 0;
+}
+
+.team-img:hover .team-icon {
+    opacity: 1;
+}
+
+.team-img:hover img {
+    transform: scale(1.1);
+}
+
+.team-icon a {
+    color: #fff;
+}
+
+.btu {
+    background-color: #f25454;
+    color: white;
+    border-radius: 5px;
+    padding: 12px 25px;
+    border: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.idea {
+    margin-top: 50px;
+}
+
+.idea h3 {
+    font-size: 35px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 25px 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    height: 100%;
+}
+
+.icon-circle {
+    border: 8px solid #007bff;
+    border-radius: 50%;
+    height: 105px;
+    width: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+}
+
+.icon-circle i {
+    font-size: 24px;
+}
+
+.icon-circle:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.review-text h2 {
+    font-size: 40px;
+}
+
+.brdr {
+    width: 40px;
+    height: 1px;
+    transition: width 0.3s;
+}
+
+.btn {
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #f25454 !important;
+    border-color: #f25454 !important;
+}
